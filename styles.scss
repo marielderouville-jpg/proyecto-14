@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle, #FFC1E3 0%, #FF7BBF 45%, #C2185B 100%);
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+svg {
+  width: 220px;
+}
+
+.head,
+.eyes,
+.ears,
+.snout,
+.nose {
+  transition: transform 0.2s ease-out;
+}
